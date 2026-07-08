@@ -1,6 +1,7 @@
 {
   "name": "client",
   "version": "1.0.0",
+  "author": "Pascal Giese",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
