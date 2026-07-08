@@ -1,0 +1,19 @@
+{
+  "name": "foundryvtt-gm-planner",
+  "version": "1.0.0",
+  "description": "Ein PF2e Encounter- & Initiative-Companion-Tool – Portfolio-Projekt zum Erlernen von TypeScript + Angular (Frontend) und Node/Express + TypeScript (Backend).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "workspaces": [
+    "client",
+    "server",
+    "shared"
+  ]
+}
